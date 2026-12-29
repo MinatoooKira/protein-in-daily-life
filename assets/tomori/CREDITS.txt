@@ -1,0 +1,34 @@
+Adelie_Tomori / 企鹅高松灯
+模型改造与配布、附带的企鹅步行动作 / Model release with walking motion
+超级无敌的霹雳p
+
+借物表 / Source credits
+Bushiroad Games / オキアミ
+头部 / Head model — Bushiroad Games, Bungle Scrungle
+企鹅 / Adélie penguin — オキアミ
+https://3d.nicovideo.jp/works/td29930
+https://www.aplaybox.com/details/model/6C86T1d32pWh
+
+User-supplied assets for a local project. No open licence is implied.
+
+标题动作观察参考 / Title motion references
+The following GIFs were used for visual timing and pose reference only.
+No GIF frames or third-party motion files from these posts are loaded by the game.
+
+交替摆翅 / Alternating belly sweep (20 fps, frames 0–71)
+https://tenor.com/view/咕咕嘎嘎-gif-15583490584168502502
+https://tenor.com/view/凑企鹅-高松灯-tomorin-你是凑企鹅-gif-13003610876326568
+
+咕咕嘎嘎、饿啊 / Bow and cry (63–134), flying kick (124–167) at 30 fps
+https://tenor.com/view/湊企鵝-管理員-終末地-gif-11009437159727691093
+https://tenor.com/view/咕咕嘎嘎-高松燈-企鵝-gif-6681390035506158773
+
+奔跑 / Tucked forward wing and loose trailing wing
+https://tenor.com/view/咕咕嘎嘎-高松燈-企鵝-user90612666605614-gif-18247147630302715133
+The arm poses follow the observed silhouettes. The cadence follows the supplied walking VMD.
+
+落水配音 / Water reaction
+“咕咕嘎嘎” — 高松灯语音 2, from Ineedlearn's TomorinPet- sound collection.
+https://github.com/Ineedlearn/TomorinPet-/blob/main/desktop-pet/sounds/voice2.mp3
+The original file is used unchanged for local playback. The source repository
+does not establish the original voice recording's redistribution rights.
