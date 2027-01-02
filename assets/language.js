@@ -1,8 +1,8 @@
 export const playerName='Tomori';
 
-export function usesChinese(){
-  const lang=new URLSearchParams(location.search).get('lang')?.toLowerCase();
-  if(lang==='ch'||/^zh(?:-|$)/.test(lang))return true;
-  if(/^en(?:-|$)/.test(lang))return false;
-  return /^zh(?:-|$)/i.test(navigator.language);
+export function usesChinese(search=location.search){
+  const lang=new URLSearchParams(search).get('lang')?.toLowerCase();
+  return lang==='ch'||/^zh(?:-|$)/.test(lang);
 }
+
+if(typeof document!=='undefined')document.documentElement.lang=usesChinese()?'zh-CN':'en';
